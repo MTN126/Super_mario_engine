@@ -38,8 +38,6 @@ Repository: `https://github.com/MTN126/Super_mario_engine`
 | Up arrow or Space | Jump (only from the ground) |
 | Esc | Quit to DOS |
 
-Debug keys: F1 (give Super Mario). Confirm this against the code before submitting, and list every debug key that stays in.
-
 ## How it works
 
 - **Display:** VGA mode 13h (320 x 200, 256 colours) at segment `A000h`. The default VGA palette is used, with named colour constants.
@@ -71,8 +69,6 @@ Enemies are stored in a table of fixed 16-byte records (type, state, x with a fr
 |---|---|
 | Game speed uses the vertical retrace (`WAIT_FRAME`, port 3DAh), not a timer interrupt | The timer hook (Module 8) is not finished yet |
 | Default VGA palette, no custom palette | The manual allows either, and it kept the art simple |
-
-Update this table if you add more deviations. The manual requires every deviation to be listed.
 
 ## Bonus features
 
