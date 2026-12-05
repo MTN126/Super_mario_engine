@@ -7,8 +7,8 @@ Course project for EL2003 – Computer Organization and Assembly Language, Fall 
 
 | Name | Roll number | Modules built |
 |---|---|---|
-| Tabish | 25I-0974 | 2, 3, 4, 5 (graphics, tiles, sprites, frame buffer), HUD, enemy movement and drawing |
-| Muskan | 25F-0659 | 7, 9, 10 (keyboard handler, movement and physics, tile and entity collision) |
+| Tabish | 25I-0974 | (graphics, tiles, sprites, frame buffer), HUD, enemy movement and drawing |
+| Muskan | 25F-0659 | (keyboard handler, movement and physics, tile and entity collision) |
 
 Repository: `https://github.com/MTN126/Super_mario_engine`
 
